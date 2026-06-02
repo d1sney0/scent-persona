@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M32 10c14 0 22 14 22 26 0 10-10 16-22 16S10 46 10 36c0-12 8-26 22-26z"/>
+  <path d="M32 10v42"/>
+  <path d="M32 14c-4 6-10 14-14 22"/>
+  <path d="M32 14c4 6 10 14 14 22"/>
+  <path d="M32 22c-3 5-7 11-10 16"/>
+  <path d="M32 22c3 5 7 11 10 16"/>
+  <path d="M32 32c-2 4-4 8-6 12"/>
+  <path d="M32 32c2 4 4 8 6 12"/>
+</svg>
